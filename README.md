@@ -2,14 +2,23 @@
 
 ### Full Stack Blockchain Developer | Building Cross-Chain, Secure & Scalable Web3 Solutions
 
+Passionate about smart contracts, dApps, and decentralized solutions with expertise in Ethereum, Solidity, and full-stack JavaScript.
+
+[1 follower](https://github.com/rakshit-singh2?tab=followers) · [0 following](https://github.com/rakshit-singh2?tab=following)
+
 ---
 
 ## 📧 Contact Me
 - **Email:** [kumarrakshit745@aol.com](mailto:kumarrakshit745@aol.com)
-- **Location:** Faridabad, India  
-- **GitHub:** [github.com/rakshit-singh2](https://github.com/rakshit-singh2)  
-- **Portfolio:** [rakshit-singh2.github.io](https://rakshit-singh2.github.io)  
-- **LinkedIn:** [linkedin.com/in/rakshit-kumar-singh-526a13146](https://www.linkedin.com/in/rakshit-kumar-singh-526a13146)  
+- **Location:** Faridabad, Haryana
+- **Local time:** 21:32
+- **Contact page:** [rakshit-singh2.github.io/rakshit-singh2/#/contact](https://rakshit-singh2.github.io/rakshit-singh2/#/contact)
+- **Portfolio:** [rakshit-singh2.github.io/rakshit-singh2](https://rakshit-singh2.github.io/rakshit-singh2/)
+- **GitHub:** [github.com/rakshit-singh2](https://github.com/rakshit-singh2)
+- **LinkedIn:** [in/rakshit-kumar-singh-526a13146](https://www.linkedin.com/in/rakshit-kumar-singh-526a13146)
+- **Telegram:** [@AgentDave007](https://telegram.me/AgentDave007)
+- **Reddit:** [u/AgentDave745](https://www.reddit.com/user/AgentDave745/?rdt=58335)
+- **YouTube:** [@RakshitKumarSingh-rt7rh](https://www.youtube.com/@RakshitKumarSingh-rt7rh)
 
 ---
 
