@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rakshit-singh1.github.io/MultiColumnEditor/sitemap.xml
